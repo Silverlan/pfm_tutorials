@@ -1,0 +1,8 @@
+"pbr"
+{
+	"textures"
+	{
+		$string albedo_map "gui/pfm/tutorials/tutorial_intro"
+		$uint32 alpha_mode 2
+	}
+}
