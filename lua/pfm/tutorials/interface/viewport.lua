@@ -75,6 +75,23 @@ gui.Tutorial.register_tutorial("viewport", "tutorials/interface/viewport", funct
 		init = function(tutorialData, slideData, slide)
 			slide:AddHighlight(slide:FindElementByPath("window_primary_viewport/viewport"))
 			slide:AddGenericMessageBox()
+			slide:AddHighlight("context_menu/fly_to_actor")
+		end,
+		nextSlide = "interaction3",
+	})
+
+	elTut:RegisterSlide("interaction3", {
+		init = function(tutorialData, slideData, slide)
+			slide:AddHighlight(slide:FindElementByPath("window_primary_viewport/viewport"))
+			slide:AddGenericMessageBox()
+		end,
+		nextSlide = "interaction4",
+	})
+
+	elTut:RegisterSlide("interaction4", {
+		init = function(tutorialData, slideData, slide)
+			slide:AddHighlight(slide:FindElementByPath("window_primary_viewport/viewport"))
+			slide:AddGenericMessageBox()
 			slideData.targetEntity = ents.find_by_uuid(uuidChar)
 			pm:DeselectAllActors()
 		end,
@@ -85,10 +102,10 @@ gui.Tutorial.register_tutorial("viewport", "tutorials/interface/viewport", funct
 			local selC = slideData.targetEntity:GetComponent("pfm_selection_wireframe")
 			return (selC ~= nil and selC:IsPersistent())
 		end,
-		nextSlide = "interaction3",
+		nextSlide = "interaction5",
 	})
 
-	elTut:RegisterSlide("interaction3", {
+	elTut:RegisterSlide("interaction5", {
 		init = function(tutorialData, slideData, slide)
 			slide:AddHighlight(slide:FindElementByPath("window_primary_viewport/viewport"))
 			slide:AddGenericMessageBox()
