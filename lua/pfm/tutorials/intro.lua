@@ -77,7 +77,7 @@ gui.Tutorial.register_tutorial("intro", "tutorials/intro", function(elTut, pm)
 			slideData.actorEditor = slide:FindElementByPath(pfm.WINDOW_ACTOR_EDITOR_UI_ID)
 			local elFocus = slide:FindElementByPath("editor_frame")
 			slide:SetFocusElement(elFocus)
-			slide:AddHighlight(slide:FindElementByPath("actor_editor_tab_button/detach_icon"), true)
+			slide:AddHighlight(slide:FindElementByPath("actor_editor_tab_button"), true)
 			slide:AddGenericMessageBox()
 		end,
 		clearCondition = function(tutorialData, slideData)
@@ -99,6 +99,17 @@ gui.Tutorial.register_tutorial("intro", "tutorials/intro", function(elTut, pm)
 				return true
 			end
 			return slideData.actorEditor:GetRootWindow() == gui.get_primary_window()
+		end,
+		nextSlide = "layout_drag_panel",
+	})
+	elTut:RegisterSlide("layout_drag_panel", {
+		init = function(tutorialData, slideData, slide)
+			pm:OpenWindow(pfm.WINDOW_ACTOR_EDITOR)
+			slide:SetFocusElement(slide:FindElementByPath("pfm/contents"))
+			slide:AddHighlight(slide:FindElementByPath("viewport_frame/tab_button_container"))
+			slide:AddHighlight(slide:FindElementByPath("timeline_frame/tab_button_container"))
+			slide:AddHighlight(slide:FindElementByPath("actor_editor_tab_button"), true)
+			slide:AddGenericMessageBox()
 		end,
 		nextSlide = "layout_change_core",
 	})
