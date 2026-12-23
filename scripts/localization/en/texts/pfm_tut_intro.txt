@@ -1,4 +1,4 @@
-pfm_tut_intro_welcome = "Hello and welcome to the Pragma Filmmaker (PFM)! This tutorial will give you a brief introduction to PFM and its interface to get you started.\n\nEvery tutorial is made up of slides like this one. You can move the text-box around by clicking and dragging it with the mouse.\nSome tutorials are voiced, in which case you can toggle the audio using the audio-button to the top left. To the top-right you can see which slide you're on and how many are left for the current tutorial.\nIf the instructions in a slide are unclear or you think they could be improved, or if you get stuck on a slide, please use the \"F\"-Button at the top to provide feedback. This will help improve the tutorials in the future.\n\nYou can click the \"{pfm_continue}\" button to go to the next slide, or quit the tutorial at any time by pressing \"{pfm_end_tutorial}\"."
+pfm_tut_intro_welcome = "Hello and welcome to the Pragma Filmmaker (PFM)! This tutorial will give you a brief introduction to PFM and its interface to get you started.\n\nEvery tutorial is made up of slides like this one. You can move the text-box around by clicking and dragging it with the mouse.\n\nYou can click the \"{pfm_continue}\" button to go to the next slide, or quit the tutorial at any time by pressing \"{pfm_end_tutorial}\"."
 
 pfm_tut_intro_interface_sections = "By default, the main interface of PFM is split into three sections: The \"Data\" section, the \"View\" section and the \"Animation\" section.\nThe highlighted section to the left is the \"data\" section. At the top of the section you can find various panel tabs for creating and editing actors, exploring and downloading assets, etc."
 
@@ -10,9 +10,11 @@ pfm_tut_intro_timeline_section = "Last but not least, the \"animation\" section 
 
 pfm_tut_intro_layout_resize = "There are several ways you can change the layout to your personal liking. To start with, you can click and drag these dividers to resize certain sections of the interface.\n\nTry dragging the divider now."
 
-pfm_tut_intro_layout_separate_window = "You can also click this icon to the top-right of any panel to detach it from the main window.\nThis is especially useful if you want to work with multiple monitors.\n\nTry clicking the icon now."
+pfm_tut_intro_layout_separate_window = "You can detach a panel so it appears as a separate window by simply clicking and dragging it away from the panel-bar.\nThis is especially useful if you want to work with multiple monitors.\n\nTry detaching the panel now."
 
-pfm_tut_intro_layout_reattach_window = "Once you've detached a window, you can resize it and move it around like any other window.\nTo re-attach it to the main UI, press the close button (X) on the top right. This will close the window and move the panel back to its original position.\n\nTry re-attaching the window now."
+pfm_tut_intro_layout_reattach_window = "Once you've detached a window, you can resize it and move it around like any other window.\nTo re-attach it to the main UI, press the close button (X) on the top right of the new window. This will close the window and move the panel back to its original position.\n\nTry re-attaching the window now."
+
+pfm_tut_intro_layout_drag_panel = "You can also drag a panel over to the panel bar of a different section to move it there."
 
 pfm_tut_intro_layout_change_core = "In addition, you can also change the core layout of the interface by selecting one of the preset options in the \"{view}\" menu in the menu bar.\n\nTry changing the layout now by choosing \"{view}\" > \"{layout}\" > \"three_columns\"."
 
